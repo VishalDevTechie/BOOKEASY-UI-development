@@ -1,0 +1,22 @@
+<h2>Available Services</h2>
+
+<div *ngIf="services.length > 0; else noData" class="services-container">
+  <mat-card *ngFor="let s of services" class="service-card" (click)="viewDetails(s.id)">
+    <mat-card-header>
+      <mat-card-title>{{ s.title }}</mat-card-title>
+      <mat-card-subtitle>{{ s.type }}</mat-card-subtitle>
+    </mat-card-header>
+    <mat-card-content>
+      <p>{{ s.description }}</p>
+      <p><strong>Base Price:</strong> ₹{{ s.basePrice }}</p>
+    </mat-card-content>
+  </mat-card>
+</div>
+
+<ng-template #noData>
+  <mat-card>
+    <mat-card-content>
+      <p>No services found.</p>
+    </mat-card-content>
+  </mat-card>
+</ng-template>

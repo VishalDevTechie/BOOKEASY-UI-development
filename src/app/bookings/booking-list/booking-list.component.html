@@ -1,0 +1,40 @@
+<mat-card class="booking-list-card">
+  <mat-card-title>📅 My Bookings</mat-card-title>
+  <mat-divider></mat-divider>
+
+  <div *ngIf="bookings.length > 0; else empty" class="booking-grid">
+    <mat-card class="booking-card" *ngFor="let booking of bookings">
+      <mat-card-header>
+        <mat-card-title>{{ booking.serviceTitle }}</mat-card-title>
+        <mat-card-subtitle>
+          {{ booking.date | date: 'fullDate' }}
+        </mat-card-subtitle>
+      </mat-card-header>
+
+      <mat-card-content>
+        <div class="time-range">
+          <span class="time">🕒 {{ booking.timeRange?.startTime }} - {{ booking.timeRange?.endTime }}</span>
+        </div>
+        <!-- <div class="serviceId">
+          <span class="id">Booking ID: {{ booking.serviceId }}</span>
+        </div> -->
+        <div class="status-price">
+          <span class="price">₹{{ booking.price }}</span>
+          <span class="status" [ngClass]="booking.status.toLowerCase()">
+            {{ booking.status }}
+          </span>
+        </div>
+      </mat-card-content>
+
+      <mat-card-actions align="end">
+        <button mat-raised-button color="primary" [routerLink]="['/bookings', booking.serviceId]">
+          View Details
+        </button>
+      </mat-card-actions>
+    </mat-card>
+  </div>
+
+  <ng-template #empty>
+    <p class="empty-state">No bookings found.</p>
+  </ng-template>
+</mat-card>

@@ -1,0 +1,7 @@
+<mat-card *ngIf="booking">
+  <mat-card-title>Booking Details</mat-card-title>
+  <p><strong>Service:</strong> {{ booking.serviceTitle }}</p>
+  <p><strong>Date:</strong> {{ booking.date }}</p>
+  <p><strong>Time:</strong> {{ booking.startTime }} - {{ booking.endTime }}</p>
+  <p><strong>Price:</strong> ₹{{ booking.basePrice }}</p>
+</mat-card>

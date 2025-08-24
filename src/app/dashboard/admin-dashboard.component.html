@@ -1,0 +1,59 @@
+<div class="admin-dashboard-container">
+  <!-- Welcome Header -->
+  <section class="welcome-banner mat-elevation-z2">
+    <div class="admin-avatar">A</div>
+    <div>
+      <h2>Welcome back, Admin</h2>
+      <p class="subtitle">System Administrator</p>
+      <p class="message">Here you can manage services, view analytics, and monitor platform activity.</p>
+    </div>
+  </section>
+
+    <!-- Quick Actions -->
+  <section class="quick-actions">
+    <h4>Quick Actions</h4>
+    <div class="action-grid">
+      <mat-card class="action-card mat-elevation-z2" routerLink="/services">
+        <mat-icon>settings</mat-icon>
+        <h3>Manage Services</h3>
+        <p>Update or remove platform services.</p>
+      </mat-card>
+
+      <mat-card class="action-card mat-elevation-z2" routerLink="/bookings">
+        <mat-icon>calendar_month</mat-icon>
+        <h3>View Bookings</h3>
+        <p>Track and manage customer bookings.</p>
+      </mat-card>
+    </div>
+  </section>
+  
+  <!-- Metrics & Analytics -->
+  <section class="metrics-section">
+    <mat-card class="metric-card mat-elevation-z4">
+      <mat-icon color="primary">event</mat-icon>
+      <div>
+        <h3>122</h3>
+        <p>Total Bookings</p>
+      </div>
+    </mat-card>
+
+    <mat-card class="metric-card mat-elevation-z4">
+      <mat-icon color="accent">build</mat-icon>
+      <div>
+        <h3>15</h3>
+        <p>Active Services</p>
+      </div>
+    </mat-card>
+
+    <!-- Optional: Booking trend chart -->
+    <mat-card class="chart-card mat-elevation-z2">
+      <h4>Bookings Overview</h4>
+      <canvas baseChart 
+              [datasets]="[{ data: [15, 40, 35, 60], label: 'Bookings' }]"
+              [labels]="['Mon', 'Tue', 'Wed', 'Thu']"
+              chartType="line">
+      </canvas>
+    </mat-card>
+  </section>
+
+</div>

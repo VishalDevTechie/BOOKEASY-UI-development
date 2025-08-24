@@ -1,0 +1,58 @@
+// .login-card {
+//   max-width: 400px;
+//   margin: 5rem auto;
+//   padding: 2rem;
+// }
+
+// .full-width {
+//   width: 100%;
+// }
+
+// .error-message {
+//   color: red;
+//   margin: 10px 0;
+// }
+
+
+// src/app/auth/login.component.scss - Updated styles
+.login-card {
+  max-width: 400px;
+  margin: 5rem auto;
+  padding: 2rem;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.error-message {
+  color: red;
+  margin: 10px 0;
+}
+
+.forgot-password-link {
+  text-align: right;
+  margin: 1rem 0;
+}
+
+.forgot-password-link a {
+  font-size: 14px;
+  color: #666;
+}
+
+.register-link {
+  text-align: center;
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #eee;
+  font-size: 14px;
+}
+
+.register-link span {
+  color: #666;
+}
+
+.register-link a {
+  color: #3f51b5;
+  font-weight: 500;
+}

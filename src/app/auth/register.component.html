@@ -1,0 +1,8 @@
+<!-- src/app/auth/register.component.html -->
+<h2>Register</h2>
+<form [formGroup]="registerForm" (ngSubmit)="submit()">
+  <label>Username: <input formControlName="username" /></label><br />
+  <label>Email: <input formControlName="email" /></label><br />
+  <label>Password: <input type="password" formControlName="password" /></label><br />
+  <button type="submit">Register</button>
+</form>

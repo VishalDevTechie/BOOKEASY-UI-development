@@ -1,0 +1,33 @@
+<ng-container *ngIf="!loading">
+  <div class="booking-form-container">
+    <h2>Book: {{ service.title }}</h2>
+    <p class="price">Base Price: ₹{{ service.basePrice }}</p>
+
+    <form [formGroup]="bookingForm" (ngSubmit)="confirmBooking()">
+      <!-- Date -->
+      <div class="form-group">
+        <label for="date">Date:</label>
+        <input id="date" type="date" formControlName="date" required />
+      </div>
+
+      <!-- Time Range -->
+      <div class="form-group time-group">
+        <div>
+          <label for="startTime">Start Time:</label>
+          <input id="startTime" type="time" formControlName="startTime" required />
+        </div>
+
+        <div>
+          <label for="endTime">End Time:</label>
+          <input id="endTime" type="time" formControlName="endTime" required />
+        </div>
+      </div>
+
+      <!-- Submit -->
+      <button type="submit" [disabled]="bookingForm.invalid">
+        Confirm Booking
+      </button>
+    </form>
+  </div>
+  
+</ng-container>

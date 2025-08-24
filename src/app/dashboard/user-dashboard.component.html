@@ -1,0 +1,58 @@
+<div class="user-dashboard-container">
+  <!-- Welcome Header -->
+  <section class="welcome-banner mat-elevation-z2">
+    <div class="user-avatar">U</div>
+    <div>
+      <h2>Welcome, User</h2>
+      <p class="subtitle">Customer Dashboard</p>
+      <p class="message">Here you can view your bookings, manage services, and track usage.</p>
+    </div>
+  </section>
+
+  <!-- Quick Actions -->
+  <section class="quick-actions">
+    <h4>Quick Actions</h4>
+    <div class="action-grid">
+      <mat-card class="action-card mat-elevation-z2" routerLink="/bookings">
+        <mat-icon>event_note</mat-icon>
+        <h3>My Bookings</h3>
+        <p>Check your upcoming and past bookings.</p>
+      </mat-card>
+
+      <mat-card class="action-card mat-elevation-z2" routerLink="/services">
+        <mat-icon>explore</mat-icon>
+        <h3>Explore Services</h3>
+        <p>Browse and book new services.</p>
+      </mat-card>
+    </div>
+  </section>
+
+  <!-- Metrics and Chart -->
+  <section class="metrics-section">
+    <mat-card class="metric-card mat-elevation-z4">
+      <mat-icon color="primary">event</mat-icon>
+      <div>
+        <h3>{{ totalBookings }}</h3>
+        <p>Total Bookings</p>
+      </div>
+    </mat-card>
+
+    <mat-card class="metric-card mat-elevation-z4">
+      <mat-icon color="accent">build</mat-icon>
+      <div>
+        <h3>{{ servicesUsed }}</h3>
+        <p>Services Used</p>
+      </div>
+    </mat-card>
+
+    <!-- Simple Line Chart (like Admin) -->
+    <mat-card class="chart-card mat-elevation-z2">
+      <h4>Booking Trends</h4>
+      <canvas baseChart
+              [datasets]="userChartData"
+              [labels]="userChartLabels"
+              chartType="line">
+      </canvas>
+    </mat-card>
+  </section>
+</div>

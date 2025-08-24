@@ -1,0 +1,67 @@
+.service-detail-container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 24px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+  h2 {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #2c3e50;
+  }
+
+  p {
+    font-size: 16px;
+    color: #444;
+    margin: 6px 0;
+  }
+
+  h4 {
+    margin-top: 24px;
+    font-size: 20px;
+    font-weight: 500;
+    color: #34495e;
+  }
+
+  .availability-section {
+    margin-top: 16px;
+
+    .availability-slot {
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 12px 16px;
+      margin-bottom: 12px;
+      background-color: #fafafa;
+
+      strong {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 6px;
+        color: #2d3436;
+      }
+
+      ul {
+        padding-left: 20px;
+
+        li {
+          font-size: 14px;
+          color: #555;
+        }
+      }
+    }
+  }
+
+  .book-button {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 24px;
+
+    button {
+      font-weight: 600;
+      padding: 10px 24px;
+    }
+  }
+}

@@ -1,0 +1,24 @@
+<div class="service-detail-container" *ngIf="service && !loading">
+  <h2>{{ service.title }}</h2>
+  <p>{{ service.description }}</p>
+  <p><strong>Type:</strong> {{ service.type }}</p>
+  <p><strong>Base Price:</strong> ₹{{ service.basePrice }}</p>
+
+  <h4>Availability:</h4>
+  <div class="availability-section">
+    <div class="availability-slot" *ngFor="let slot of service.availabilitySlots">
+      <strong>{{ slot.date }}</strong>
+      <ul>
+        <li *ngFor="let time of slot.timeRanges">
+          {{ time.startTime || 'N/A' }} - {{ time.endTime || 'N/A' }}
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="book-button">
+    <button mat-raised-button color="primary" [routerLink]="['/bookings/book', service.id]">
+      Book Now
+    </button>
+  </div>
+</div>
